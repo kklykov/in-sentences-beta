@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "android": {
+    "latest_build": 12,
+    "latest_version": "0.2.1",
+    "min_build": 11,
+    "update_url": "https://kklykov.github.io/in-sentences-beta/",
+    "whats_new": {
+      "ru": [
+        "Уведомление о новых версиях в приложении"
+      ],
+      "en": [
+        "New-version notice inside the app"
+      ],
+      "es": [
+        "Aviso de versión nueva dentro de la app"
+      ]
+    }
+  }
+}
