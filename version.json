@@ -21,19 +21,22 @@
     }
   },
   "ios": {
-    "latest_build": 5,
-    "latest_version": "0.3.0",
+    "latest_build": 6,
+    "latest_version": "0.3.2",
     "min_build": 4,
     "update_url": "itms-beta://",
     "whats_new": {
       "ru": [
-        "Новый курс: русские глаголы для тех, кто говорит по-испански или по-английски"
+        "После первой смены курса «Сегодня» и «Прогресс» сразу работают",
+        "Ударение в русских словах стоит над своей гласной"
       ],
       "en": [
-        "New course: Russian verbs for Spanish and English speakers"
+        "Today and Progress work right after the first change of course",
+        "Stress marks in Russian words sit over their vowel"
       ],
       "es": [
-        "Curso nuevo: verbos rusos para hispanohablantes y angloparlantes"
+        "Hoy y Progreso funcionan nada más cambiar de curso por primera vez",
+        "El acento de las palabras rusas va sobre su vocal"
       ]
     }
   }
