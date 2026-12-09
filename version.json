@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "android": {
-    "latest_build": 13,
-    "latest_version": "0.3.0",
+    "latest_build": 14,
+    "latest_version": "0.3.1",
     "min_build": 11,
     "update_url": "https://kklykov.github.io/in-sentences-beta/",
     "whats_new": {
       "ru": [
-        "Новый курс: русские глаголы для тех, кто говорит по-испански или по-английски"
+        "Уведомление о новой версии теперь работает на Android"
       ],
       "en": [
-        "New course: Russian verbs for Spanish and English speakers"
+        "The new-version notice now works on Android"
       ],
       "es": [
-        "Curso nuevo: verbos rusos para hispanohablantes y angloparlantes"
+        "El aviso de versión nueva ya funciona en Android"
       ]
     }
   },
