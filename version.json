@@ -18,19 +18,19 @@
     }
   },
   "ios": {
-    "latest_build": 4,
-    "latest_version": "0.2.1",
+    "latest_build": 5,
+    "latest_version": "0.3.0",
     "min_build": 4,
     "update_url": "itms-beta://",
     "whats_new": {
       "ru": [
-        "Уведомление о новых версиях в приложении"
+        "Новый курс: русские глаголы для тех, кто говорит по-испански или по-английски"
       ],
       "en": [
-        "New-version notice inside the app"
+        "New course: Russian verbs for Spanish and English speakers"
       ],
       "es": [
-        "Aviso de versión nueva dentro de la app"
+        "Curso nuevo: verbos rusos para hispanohablantes y angloparlantes"
       ]
     }
   }
