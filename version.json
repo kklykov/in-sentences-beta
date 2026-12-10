@@ -1,42 +1,42 @@
 {
   "schema": 1,
   "android": {
-    "latest_build": 15,
-    "latest_version": "0.3.2",
-    "min_build": 11,
+    "latest_build": 16,
+    "latest_version": "0.3.3",
+    "min_build": 16,
     "update_url": "https://kklykov.github.io/in-sentences-beta/",
     "whats_new": {
       "ru": [
-        "После первой смены курса «Сегодня» и «Прогресс» сразу работают",
-        "Ударение в русских словах стоит над своей гласной"
+        "Русский курс: прошедшее время и сослагательное наклонение со всеми местоимениями — я, ты, мы, вы",
+        "«Я» и «ты» — отдельно для мужчины и для женщины"
       ],
       "en": [
-        "Today and Progress work right after the first change of course",
-        "Stress marks in Russian words sit over their vowel"
+        "Russian course: the past and the conditional with every pronoun — я, ты, мы, вы",
+        "я and ты have a row for a man and a row for a woman"
       ],
       "es": [
-        "Hoy y Progreso funcionan nada más cambiar de curso por primera vez",
-        "El acento de las palabras rusas va sobre su vocal"
+        "Curso de ruso: el pasado y el condicional con todos los pronombres — я, ты, мы, вы",
+        "я y ты, por separado para hombre y para mujer"
       ]
     }
   },
   "ios": {
-    "latest_build": 6,
-    "latest_version": "0.3.2",
-    "min_build": 4,
+    "latest_build": 7,
+    "latest_version": "0.3.3",
+    "min_build": 7,
     "update_url": "itms-beta://",
     "whats_new": {
       "ru": [
-        "После первой смены курса «Сегодня» и «Прогресс» сразу работают",
-        "Ударение в русских словах стоит над своей гласной"
+        "Русский курс: прошедшее время и сослагательное наклонение со всеми местоимениями — я, ты, мы, вы",
+        "«Я» и «ты» — отдельно для мужчины и для женщины"
       ],
       "en": [
-        "Today and Progress work right after the first change of course",
-        "Stress marks in Russian words sit over their vowel"
+        "Russian course: the past and the conditional with every pronoun — я, ты, мы, вы",
+        "я and ты have a row for a man and a row for a woman"
       ],
       "es": [
-        "Hoy y Progreso funcionan nada más cambiar de curso por primera vez",
-        "El acento de las palabras rusas va sobre su vocal"
+        "Curso de ruso: el pasado y el condicional con todos los pronombres — я, ты, мы, вы",
+        "я y ты, por separado para hombre y para mujer"
       ]
     }
   }
