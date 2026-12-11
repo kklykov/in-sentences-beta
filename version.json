@@ -21,22 +21,22 @@
     }
   },
   "ios": {
-    "latest_build": 7,
-    "latest_version": "0.3.3",
+    "latest_build": 8,
+    "latest_version": "0.3.4",
     "min_build": 7,
     "update_url": "itms-beta://",
     "whats_new": {
       "ru": [
-        "Русский курс: прошедшее время и сослагательное наклонение со всеми местоимениями — я, ты, мы, вы",
-        "«Я» и «ты» — отдельно для мужчины и для женщины"
+        "Регистрация после выхода из аккаунта снова работает",
+        "Ошибка сервера больше не показывается как «Нет соединения»"
       ],
       "en": [
-        "Russian course: the past and the conditional with every pronoun — я, ты, мы, вы",
-        "я and ты have a row for a man and a row for a woman"
+        "Signing up after signing out works again",
+        "A server error is no longer shown as “No connection”"
       ],
       "es": [
-        "Curso de ruso: el pasado y el condicional con todos los pronombres — я, ты, мы, вы",
-        "я y ты, por separado para hombre y para mujer"
+        "El registro tras cerrar sesión vuelve a funcionar",
+        "Un error del servidor ya no aparece como «No hay conexión»"
       ]
     }
   }
