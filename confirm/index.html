@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- The page a sign-up confirmation link ends on (PLAN.md 8.1). Published as
+     confirm/ of the beta page (beta-page/README.md); texts and logic in confirm.js. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>En frases</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1B3AA8">
+<link rel="icon" type="image/png" href="../icon-512.png">
+<style>
+@font-face { font-family: Onest; src: url(../fonts/Onest-Regular.ttf) format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Onest; src: url(../fonts/Onest-SemiBold.ttf) format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Onest; src: url(../fonts/Onest-ExtraBold.ttf) format("truetype"); font-weight: 800; font-display: swap; }
+
+/* Tokens of the app (PLAN.md 15.2 / 15.3), as on the beta page and in the e-mails. */
+:root {
+  --ground: #F3F5FC; --surface: #FFFFFF; --ink: #1A1F36; --muted: #55607A;
+  --shade: #C6D0EE; --note: #FFF6DD; --highlight: #FBE3A6; --on-highlight: #5C4200;
+  --button: #1B3AA8; --button-shade: #122877; --on-button: #FFFFFF;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #14171F; --surface: #1D212C; --ink: #D5D9E3; --muted: #9299AB;
+    --shade: #0E1016; --note: #26241C; --highlight: #3A3320; --on-highlight: #D9C690;
+    --button: #5C69A3; --button-shade: #414C7C; --on-button: #EEF0F6;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; background: var(--ground); color: var(--ink);
+  font: 400 16px/1.5 Onest, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: max(24px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+}
+main { max-width: 560px; margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 10px; margin: 8px 0 20px; font-weight: 800; font-size: 18px; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+.card {
+  background: var(--surface); border-radius: 24px; padding: 28px 24px;
+  box-shadow: 0 5px 0 var(--shade);
+}
+h1 { margin: 0 0 12px; font-size: 28px; line-height: 1.2; font-weight: 800; }
+h1 span {
+  background: var(--highlight); color: var(--on-highlight); padding: 0 4px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+p { margin: 0 0 12px; }
+.lead { font-size: 17px; }
+.button {
+  display: flex; align-items: center; justify-content: center; min-height: 54px; margin: 20px 0 4px;
+  border-radius: 999px; background: var(--button); color: var(--on-button); text-decoration: none;
+  font-weight: 600; font-size: 17px; box-shadow: 0 5px 0 var(--button-shade);
+}
+.note { background: var(--note); border-radius: 16px; padding: 16px; margin-top: 20px; font-size: 15px; }
+.note p:last-child { margin-bottom: 0; }
+.note strong { display: block; margin-bottom: 4px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="../icon-512.png" alt=""><span>En frases</span></div>
+  <div class="card" data-show="confirmed" hidden>
+    <h1><span data-text="confirmedTitle"></span></h1>
+    <p class="lead" data-text="confirmedLead"></p>
+    <div data-show="app" hidden>
+      <p data-text="confirmedHere"></p>
+      <a class="button" data-open data-text="open" href="#"></a>
+    </div>
+    <div class="note">
+      <strong data-text="elsewhereLead"></strong>
+      <p data-text="elsewhere"></p>
+    </div>
+  </div>
+  <div class="card" data-show="failed" hidden>
+    <h1><span data-text="failedTitle"></span></h1>
+    <p class="lead" data-text="failedLead"></p>
+    <div class="note">
+      <p data-text="failedConfirmed"></p>
+      <p data-text="failedNotYet"></p>
+    </div>
+  </div>
+</main>
+<script type="module" src="confirm.js"></script>
+</body>
+</html>
