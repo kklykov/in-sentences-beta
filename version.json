@@ -24,22 +24,25 @@
     }
   },
   "ios": {
-    "latest_build": 8,
-    "latest_version": "0.3.4",
+    "latest_build": 9,
+    "latest_version": "0.3.5",
     "min_build": 7,
     "update_url": "itms-beta://",
     "whats_new": {
       "ru": [
-        "Регистрация после выхода из аккаунта снова работает",
-        "Ошибка сервера больше не показывается как «Нет соединения»"
+        "Почту можно подтвердить на любом устройстве — приложение продолжит само",
+        "Кнопка с глазом показывает пароль",
+        "Сведения о телефоне можно добавить и к идее"
       ],
       "en": [
-        "Signing up after signing out works again",
-        "A server error is no longer shown as “No connection”"
+        "Confirm your email on any device; the app moves on by itself",
+        "An eye button shows your password",
+        "Device details can be included with an idea too"
       ],
       "es": [
-        "El registro tras cerrar sesión vuelve a funcionar",
-        "Un error del servidor ya no aparece como «No hay conexión»"
+        "Puedes confirmar el correo en cualquier dispositivo; la app sigue sola",
+        "Un botón con un ojo muestra la contraseña",
+        "También puedes añadir los datos del teléfono a una idea"
       ]
     }
   }
