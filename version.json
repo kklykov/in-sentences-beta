@@ -24,7 +24,7 @@
     }
   },
   "ios": {
-    "latest_build": 9,
+    "latest_build": 10,
     "latest_version": "0.3.5",
     "min_build": 7,
     "update_url": "itms-beta://",
