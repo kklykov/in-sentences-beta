@@ -26,7 +26,7 @@ export const strings = {
     open: "Open En frases",
     elsewhereLead: "Signed up on another device?",
     elsewhere:
-      "Go back to the app there, tap “Use a different email” and sign in on the “Sign in” tab with your email and password.",
+      "Go back to the app and keep it open: it will move on by itself in a few seconds. If it doesn’t, tap “Use a different email” and sign in with your email and password.",
     failedTitle: "This link no longer works",
     failedLead: "It has already been used, or it has expired.",
     failedConfirmed:
@@ -43,7 +43,7 @@ export const strings = {
     open: "Abrir En frases",
     elsewhereLead: "¿Te has registrado en otro dispositivo?",
     elsewhere:
-      "Vuelve a la app en ese dispositivo, toca «Usar otro correo» y entra en la pestaña «Entrar» con tu correo y tu contraseña.",
+      "Vuelve a la app y déjala abierta: seguirá sola en unos segundos. Si no lo hace, toca «Usar otro correo» y entra con tu correo y tu contraseña.",
     failedTitle: "Este enlace ya no funciona",
     failedLead: "Ya se ha usado o ha caducado.",
     failedConfirmed:
@@ -60,7 +60,7 @@ export const strings = {
     open: "Открыть En frases",
     elsewhereLead: "Аккаунт создан на другом устройстве?",
     elsewhere:
-      "Вернись в приложение на нём, нажми «Указать другую почту» и войди на вкладке «Вход» с почтой и паролем.",
+      "Вернись в приложение и не закрывай его: через несколько секунд оно само перейдёт дальше. Если этого не произойдёт, нажми «Указать другую почту» и войди с почтой и паролем.",
     failedTitle: "Ссылка больше не работает",
     failedLead: "Ею уже воспользовались, или она устарела.",
     failedConfirmed:
@@ -98,14 +98,31 @@ export function pageState(search, hash = "", preferred = []) {
   return { lang, kind: "confirmed", appLink };
 }
 
-/** Fills the elements of index.html marked with `data-text` / `data-show`. */
-export function render(doc, state) {
+/**
+ * False on a computer, where there is no app to open. An iPad and an Android
+ * browser asking for the desktop site name a computer too, but have a touch
+ * screen. An unknown browser counts as a phone: a button that does nothing is
+ * better than no button on the phone that signed up.
+ */
+export function canOpenApp({ userAgent = "", maxTouchPoints = 0 }) {
+  if (/Windows NT/.test(userAgent)) return false;
+  if (/Macintosh|X11/.test(userAgent)) return maxTouchPoints > 1;
+  return true;
+}
+
+/**
+ * Fills the elements of index.html marked with `data-text` / `data-show`. The
+ * button that opens the app needs its link and a device that can have the app.
+ */
+export function render(doc, state, { canOpenApp }) {
   const t = strings[state.lang];
   doc.documentElement.lang = state.lang;
   doc.title = t.pageTitle;
   for (const el of doc.querySelectorAll("[data-show]")) {
     const show = el.dataset.show;
-    el.hidden = show === "app" ? !state.appLink : show !== state.kind;
+    el.hidden = show === "app"
+      ? !(state.appLink && canOpenApp)
+      : show !== state.kind;
   }
   for (const el of doc.querySelectorAll("[data-text]")) {
     el.textContent = t[el.dataset.text];
@@ -118,5 +135,6 @@ if (typeof document !== "undefined") {
   render(
     document,
     pageState(location.search, location.hash, navigator.languages ?? []),
+    { canOpenApp: canOpenApp(navigator) },
   );
 }
