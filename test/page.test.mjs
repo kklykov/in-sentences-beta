@@ -49,6 +49,11 @@ test("the language chosen before wins over the browser's", () => {
   assert.equal(openedIn("es-ES", "en"), "en");
 });
 
+test("a saved value that is not a language of the page is ignored", () => {
+  assert.equal(openedIn("es-ES", "de"), "es");
+  assert.equal(openedIn("fr-FR", "undefined"), "en");
+});
+
 test("every language has a button and its own style rule", () => {
   for (const lang of languages) {
     assert.match(body, new RegExp(`<button type="button" data-set="${lang}"`), lang);

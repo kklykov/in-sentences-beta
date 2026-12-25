@@ -236,7 +236,7 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16
   try { saved = localStorage.getItem('lang'); } catch (e) {}
   var known = ['ru', 'en', 'es'];
   var browser = (navigator.language || '').toLowerCase().split('-')[0];
-  set(saved || (known.indexOf(browser) >= 0 ? browser : 'en'));
+  set(known.indexOf(saved) >= 0 ? saved : known.indexOf(browser) >= 0 ? browser : 'en');
   document.querySelectorAll('.switch button').forEach(function (b) {
     b.addEventListener('click', function () { set(b.dataset.set); });
   });
