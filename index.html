@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>En frases · beta</title>
-<meta name="description" content="En frases — испанские глаголы во фразах. Тестовая версия для Android. / Spanish verbs in sentences. Android test build.">
+<meta name="description" content="En frases — испанские глаголы во фразах. Тестовая версия для Android. / Spanish verbs in sentences. Android test build. / Verbos en frases. Versión de prueba para Android.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1B3AA8">
 <link rel="icon" type="image/png" href="icon-512.png">
@@ -34,7 +34,7 @@ body {
   margin: 0; background: var(--ground); color: var(--ink);
   font: 400 16px/1.5 Onest, system-ui, sans-serif;
 }
-.lang-ru [lang="en"], .lang-en [lang="ru"] { display: none !important; }
+.lang-ru [lang]:not([lang="ru"]), .lang-en [lang]:not([lang="en"]), .lang-es [lang]:not([lang="es"]) { display: none !important; }
 
 .hero {
   background: var(--brand); color: #fff; text-align: center;
@@ -88,6 +88,7 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16
   <div class="switch" role="group" aria-label="Language">
     <button type="button" data-set="ru" aria-pressed="true">RU</button>
     <button type="button" data-set="en" aria-pressed="false">EN</button>
+    <button type="button" data-set="es" aria-pressed="false">ES</button>
   </div>
 
   <!-- The app icon (B · Phrase), written like the app's loading screen:
@@ -114,8 +115,10 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16
   <h1>En frases</h1>
   <p class="tag" lang="ru">Испанские глаголы во фразах: каждая форма — в живом примере с переводом и объяснением.</p>
   <p class="tag" lang="en">Spanish verbs in sentences: every form in a real example, with a translation and an explanation.</p>
+  <p class="tag" lang="es">Verbos en frases: cada forma, en un ejemplo real, con su traducción y su explicación.</p>
   <span class="badge" lang="ru">Тестовая версия 0.3.5 · Android</span>
   <span class="badge" lang="en">Test build 0.3.5 · Android</span>
+  <span class="badge" lang="es">Versión de prueba 0.3.5 · Android</span>
 </header>
 
 <main>
@@ -123,16 +126,20 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16
     <a class="btn" href="downloads/en-frases-0.3.5-arm64.apk" download>
       <span lang="ru">Скачать APK <small>· 25 МБ</small></span>
       <span lang="en">Download the APK <small>· 25 MB</small></span>
+      <span lang="es">Descargar el APK <small>· 25 MB</small></span>
     </a>
     <p class="alt" lang="ru">Для большинства телефонов. Старый телефон и APK не ставится?
       <a href="downloads/en-frases-0.3.5-armv7.apk" download>Версия для 32-битных устройств</a></p>
     <p class="alt" lang="en">For most phones. Older phone and the APK won’t install?
       <a href="downloads/en-frases-0.3.5-armv7.apk" download>Build for 32-bit devices</a></p>
+    <p class="alt" lang="es">Para la mayoría de los móviles. ¿El tuyo es antiguo y el APK no se instala?
+      <a href="downloads/en-frases-0.3.5-armv7.apk" download>Versión para dispositivos de 32 bits</a></p>
   </section>
 
   <section class="card">
     <h2 lang="ru">Как установить</h2>
     <h2 lang="en">How to install</h2>
+    <h2 lang="es">Cómo instalarla</h2>
     <ol lang="ru">
       <li>Нажми «Скачать APK» на телефоне с Android 8 или новее.</li>
       <li>Открой скачанный файл. Если телефон спросит, разреши браузеру устанавливать приложения.</li>
@@ -145,11 +152,18 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16
       <li>If Google Play Protect warns about an unknown app, choose “Install anyway”.</li>
       <li>New versions install over the old one — your progress is kept in your account.</li>
     </ol>
+    <ol lang="es">
+      <li>Toca «Descargar el APK» en un móvil con Android 8 o posterior.</li>
+      <li>Abre el archivo descargado. Si el móvil te lo pide, permite que el navegador instale aplicaciones.</li>
+      <li>Si Google Play Protect avisa de que no conoce la aplicación, elige instalarla de todas formas.</li>
+      <li>Las versiones nuevas se instalan encima de la anterior: tu progreso se guarda en tu cuenta.</li>
+    </ol>
   </section>
 
   <section class="card">
     <h2 lang="ru">Что есть в тестовой версии</h2>
     <h2 lang="en">What’s in this test build</h2>
+    <h2 lang="es">Qué hay en esta versión de prueba</h2>
     <ul lang="ru">
       <li>100 самых частых глаголов во всех 17 временах — 9&nbsp;755 фраз.</li>
       <li>Три режима: «Слушать», «Карточки», «Пропуск»; повторение выученного.</li>
@@ -172,24 +186,39 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16
       <li>New course: Russian verbs for Spanish and English speakers — 100 verb pairs, 3,367 sentences.</li>
       <li>Interface in English, Russian or Spanish; change the language and course in Settings.</li>
     </ul>
+    <ul lang="es">
+      <li>Curso de español, con la interfaz en ruso o en inglés: los 100 verbos más frecuentes en los 17 tiempos, 9755 frases.</li>
+      <li>Tres modos: «Escuchar», «Tarjetas» y «Rellenar el hueco»; repaso de lo aprendido.</li>
+      <li>Progreso, recordatorios y la «Biblioteca», con tus propias frases.</li>
+      <li>Una descripción de cada tiempo; toca un verbo para ver su traducción.</li>
+      <li>Tus propios verbos o los más frecuentes; «Rellenar el hueco» repite una forma hasta que se te queda.</li>
+      <li>Cuántas formas has practicado y aprendido por día, semana, mes y año; tu racha de días seguidos.</li>
+      <li>Cuántos aciertos faltan para dar una forma por aprendida; qué parte de los verbos del habla cubren los que ya has aprendido.</li>
+      <li>Curso nuevo: verbos rusos para quien habla español o inglés, con 100 parejas de verbos y 5437 frases.</li>
+      <li>Interfaz en español, ruso o inglés; el idioma y el curso se cambian en «Ajustes».</li>
+    </ul>
     <p class="note" lang="ru">Это тест: фразы озвучивает голос телефона, тексты условий и политики — черновики, данные могут быть сброшены. Ошибки и идеи — через кнопку с облачком в приложении.</p>
     <p class="note" lang="en">This is a test: sentences are read by the phone’s voice, the Terms and Privacy Policy are drafts, and data may be reset. Report bugs and ideas with the speech-bubble button in the app.</p>
+    <p class="note" lang="es">Esto es una prueba: las frases las lee la voz del móvil, las condiciones y la política de privacidad son borradores y los datos pueden borrarse. Envía los errores y las ideas con el botón del bocadillo de la app.</p>
   </section>
 
   <section class="card">
     <h2 lang="ru">Проверка файла</h2>
     <h2 lang="en">Verify the file</h2>
+    <h2 lang="es">Comprobar el archivo</h2>
     <p class="muted" lang="ru">SHA-256 файлов и отпечаток подписи:</p>
     <p class="muted" lang="en">SHA-256 of the files and the signing certificate:</p>
+    <p class="muted" lang="es">SHA-256 de los archivos y huella de la firma:</p>
     <p class="muted">arm64: <code>684fe2fe09e1e266a94197c92eeada939d2e5cde9c8a692f427c4047b9881978</code></p>
     <p class="muted">armv7: <code>dfaf5937b37a682a71b14b56c5f9a224e304e8306b240074533e96a51689f63b</code></p>
-    <p class="muted"><span lang="ru">Подпись</span><span lang="en">Certificate</span>: <code>7ab5303fceea90aacb1aca95f8e9955fee16f3e949bfa0f852128109c880af15</code></p>
+    <p class="muted"><span lang="ru">Подпись</span><span lang="en">Certificate</span><span lang="es">Firma</span>: <code>7ab5303fceea90aacb1aca95f8e9955fee16f3e949bfa0f852128109c880af15</code></p>
   </section>
 </main>
 
 <footer>
   <span lang="ru">Обновлено 16 декабря 2026 · версия 0.3.5 (18)</span>
   <span lang="en">Updated December 16, 2026 · version 0.3.5 (18)</span>
+  <span lang="es">Actualizado el 16 de diciembre de 2026 · versión 0.3.5 (18)</span>
 </footer>
 
 <script>
@@ -205,7 +234,9 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16
   }
   var saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
-  set(saved || ((navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en'));
+  var known = ['ru', 'en', 'es'];
+  var browser = (navigator.language || '').toLowerCase().split('-')[0];
+  set(saved || (known.indexOf(browser) >= 0 ? browser : 'en'));
   document.querySelectorAll('.switch button').forEach(function (b) {
     b.addEventListener('click', function () { set(b.dataset.set); });
   });
