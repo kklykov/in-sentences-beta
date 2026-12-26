@@ -30,7 +30,7 @@ The second one needs Java and the Android SDK build tools (`ANDROID_HOME`). Push
 
 In `version.json`, `latest_build` is the newest build and **`min_build` the oldest one that still
 works: every build below it is locked out** until it is updated. Raise it only for that. The Android
-build is the one of `pubspec.yaml` (18), not the versionCode of the APKs (2018 and 1018). Update the
+build is the one of `pubspec.yaml` (20), not the versionCode of the APKs (2020 and 1020). Update the
 file last, once the APKs are on the page or the build is in TestFlight; until then the check accepts
 the previous Android build in it.
 
