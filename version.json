@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "android": {
-    "latest_build": 18,
-    "latest_version": "0.3.5",
+    "latest_build": 20,
+    "latest_version": "0.3.6",
     "min_build": 16,
     "update_url": "https://kklykov.github.io/in-sentences-beta/",
     "whats_new": {
       "ru": [
-        "Почту можно подтвердить на любом устройстве — приложение продолжит само",
-        "Кнопка с глазом показывает пароль",
-        "Сведения о телефоне можно добавить и к идее"
+        "В «Пропуске» ответ пишется прямо внутри пропуска",
+        "Выход из аккаунта теперь срабатывает и после работы без сети",
+        "При плохой сети запуск не зависает; исправлены и другие ошибки"
       ],
       "en": [
-        "Confirm your email on any device; the app moves on by itself",
-        "An eye button shows your password",
-        "Device details can be included with an idea too"
+        "In Fill the gap, you type the answer right inside the gap",
+        "Signing out now works after a while offline too",
+        "The app no longer hangs at start on a bad connection; other fixes"
       ],
       "es": [
-        "Puedes confirmar el correo en cualquier dispositivo; la app sigue sola",
-        "Un botón con un ojo muestra la contraseña",
-        "También puedes añadir los datos del teléfono a una idea"
+        "En «Rellenar el hueco» escribes la respuesta dentro del propio hueco",
+        "Cerrar sesión ya funciona también después de un rato sin conexión",
+        "La app ya no se queda parada al abrir con mala conexión; otros arreglos"
       ]
     }
   },
